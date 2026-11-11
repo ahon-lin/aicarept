@@ -1,0 +1,48 @@
+@use "flex" as *;
+@use "transition" as *;
+@use "opacity" as *;
+@use "breakpoint" as *;
+
+/* tab */
+@mixin s-tabs($fontsize, $tabsID, $panelClass, $panelID) {
+  display: none;
+
+  &:checked + label {
+    border-color: var(--orange);
+    color: var(--black);
+  }
+
+  & + label {
+    @include flexbox(row, center, center);
+    width: 200px;
+    color: var(--fontColor);
+    cursor: pointer;
+    font-size: $fontsize;
+    @include ease(0.2s);
+    padding: 16px 4px;
+    border-radius: 100px;
+    border: 2px solid var(--lightGrayf3);
+    text-align: center;
+
+    @include for-phone {
+      font-size: 1rem;
+    }
+
+    &:hover {
+      border-color: var(--orange);
+      color: var(--black);
+      opacity: 0.85;
+      cursor: pointer;
+    }
+  }
+
+  @for $i from 1 through 50 {
+    &#{$tabsID}#{$i}:checked {
+      ~ #{$panelClass} #{$panelID}-#{$i} {
+        display: block;
+        z-index: 1;
+        @include show;
+      }
+    }
+  }
+}

@@ -1,3 +1,5 @@
+@use "../helpers/allMixins" as *;
+
 .launchScreen {
   position: fixed;
   background: var(--white);

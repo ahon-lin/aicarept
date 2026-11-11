@@ -1,3 +1,5 @@
+@use "../helpers/allMixins" as *;
+
 .aicare-checkbox,
 .aicare-radio {
   @include flexbox(row, center, flex-start);

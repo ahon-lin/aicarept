@@ -1,3 +1,5 @@
+@use "../helpers/allMixins" as *;
+
 .article.cover {
   // max-width: 1200px;
   // max-height: 600px;
@@ -397,7 +399,6 @@ a.yo-link {
     }
     .ytp-cued-thumbnail-overlay-image {
       background-size: contain;
-      -moz-background-size: contain;
       -webkit-background-size: contain;
     }
   }
@@ -645,7 +646,7 @@ a.yo-link {
         grid-template-columns: 1fr;
         gap: 8px;
       }
-      &.1row {
+      &.row-1 {
         grid-template-columns: 1fr;
       }
       &:last-child {

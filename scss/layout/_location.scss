@@ -1,3 +1,5 @@
+@use "../helpers/allMixins" as *;
+
 .locationContainer {
   padding: 100px 100px 40px 100px;
   max-width: 1400px;

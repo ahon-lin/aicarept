@@ -1,3 +1,5 @@
+@use "../helpers/allMixins" as *;
+
 .aicare-button {
   @include flexbox-gap(row, center, center, 8px);
   background: var(--orange-gradient);

@@ -1,3 +1,5 @@
+@use "../helpers/allMixins" as *;
+
 .facility {
   display: grid;
   gap: 32px;

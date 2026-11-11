@@ -1,3 +1,5 @@
+@use "../helpers/allMixins" as *;
+
 .comment {
   @include flexbox-gap(column, center, center, 32px);
   position: relative;
