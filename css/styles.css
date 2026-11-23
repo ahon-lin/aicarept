@@ -7629,6 +7629,347 @@ section.facility {
     width: 28%;
   }
 }
+.team-member .team-panel.cha input[type=radio] {
+  display: none;
+}
+.team-member .team-panel.cha input[type=radio]:checked + label {
+  border-color: var(--orange);
+  color: var(--black);
+}
+.team-member .team-panel.cha input[type=radio] + label {
+  display: -moz-flex;
+  display: -ms-flex;
+  display: -o-flex;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  width: 200px;
+  color: var(--fontColor);
+  cursor: pointer;
+  font-size: 1.125rem;
+  transition: all 0.2s ease;
+  padding: 16px 4px;
+  border-radius: 100px;
+  border: 2px solid var(--lightGrayf3);
+  text-align: center;
+}
+@media (max-width: 480px) {
+  .team-member .team-panel.cha input[type=radio] + label {
+    font-size: 1rem;
+  }
+}
+.team-member .team-panel.cha input[type=radio] + label:hover {
+  border-color: var(--orange);
+  color: var(--black);
+  opacity: 0.85;
+  cursor: pointer;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha1:checked ~ .panel-cha #panel-cha-1 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha2:checked ~ .panel-cha #panel-cha-2 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha3:checked ~ .panel-cha #panel-cha-3 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha4:checked ~ .panel-cha #panel-cha-4 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha5:checked ~ .panel-cha #panel-cha-5 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha6:checked ~ .panel-cha #panel-cha-6 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha7:checked ~ .panel-cha #panel-cha-7 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha8:checked ~ .panel-cha #panel-cha-8 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha9:checked ~ .panel-cha #panel-cha-9 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha10:checked ~ .panel-cha #panel-cha-10 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha11:checked ~ .panel-cha #panel-cha-11 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha12:checked ~ .panel-cha #panel-cha-12 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha13:checked ~ .panel-cha #panel-cha-13 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha14:checked ~ .panel-cha #panel-cha-14 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha15:checked ~ .panel-cha #panel-cha-15 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha16:checked ~ .panel-cha #panel-cha-16 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha17:checked ~ .panel-cha #panel-cha-17 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha18:checked ~ .panel-cha #panel-cha-18 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha19:checked ~ .panel-cha #panel-cha-19 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha20:checked ~ .panel-cha #panel-cha-20 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha21:checked ~ .panel-cha #panel-cha-21 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha22:checked ~ .panel-cha #panel-cha-22 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha23:checked ~ .panel-cha #panel-cha-23 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha24:checked ~ .panel-cha #panel-cha-24 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha25:checked ~ .panel-cha #panel-cha-25 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha26:checked ~ .panel-cha #panel-cha-26 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha27:checked ~ .panel-cha #panel-cha-27 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha28:checked ~ .panel-cha #panel-cha-28 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha29:checked ~ .panel-cha #panel-cha-29 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha30:checked ~ .panel-cha #panel-cha-30 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha31:checked ~ .panel-cha #panel-cha-31 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha32:checked ~ .panel-cha #panel-cha-32 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha33:checked ~ .panel-cha #panel-cha-33 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha34:checked ~ .panel-cha #panel-cha-34 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha35:checked ~ .panel-cha #panel-cha-35 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha36:checked ~ .panel-cha #panel-cha-36 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha37:checked ~ .panel-cha #panel-cha-37 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha38:checked ~ .panel-cha #panel-cha-38 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha39:checked ~ .panel-cha #panel-cha-39 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha40:checked ~ .panel-cha #panel-cha-40 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha41:checked ~ .panel-cha #panel-cha-41 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha42:checked ~ .panel-cha #panel-cha-42 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha43:checked ~ .panel-cha #panel-cha-43 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha44:checked ~ .panel-cha #panel-cha-44 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha45:checked ~ .panel-cha #panel-cha-45 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha46:checked ~ .panel-cha #panel-cha-46 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha47:checked ~ .panel-cha #panel-cha-47 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha48:checked ~ .panel-cha #panel-cha-48 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha49:checked ~ .panel-cha #panel-cha-49 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cha input[type=radio]#form-tab-cha50:checked ~ .panel-cha #panel-cha-50 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+@media (max-width: 480px) {
+  .team-member .team-panel.cha input[type=radio] + label {
+    width: 28%;
+  }
+}
 .team-member .team-panel.tnn input[type=radio] {
   display: none;
 }

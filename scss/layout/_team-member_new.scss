@@ -153,6 +153,16 @@
         }
       }
     }
+    &.cha {
+      input[type="radio"] {
+        @include s-tabs(1.125rem, "#form-tab-cha", ".panel-cha", "#panel-cha");
+      }
+      @include for-phone {
+        input[type="radio"] + label {
+          width: 28%;
+        }
+      }
+    }
     &.tnn {
       input[type="radio"] {
         @include s-tabs(1.125rem, "#form-tab-tnn", ".panel-tnn", "#panel-tnn");

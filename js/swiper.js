@@ -301,6 +301,7 @@ const locations = [
   "hsh",
   "mia",
   "txg",
+  "cha",
   "tnn",
   "khh",
 ];
