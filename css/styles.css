@@ -2205,7 +2205,7 @@ hr {
 }
 .colophon-top .reservation .reserve-bottom form {
   display: grid;
-  gap: 12px;
+  gap: 16px;
   grid-template-columns: auto;
   margin-bottom: 24px;
   color: var(--fontColor);
@@ -3172,6 +3172,11 @@ a.yo-link:hover {
   max-width: 800px;
   margin: auto;
 }
+.yt-container.short {
+  height: auto;
+  aspect-ratio: 9/16;
+  max-width: 100%;
+}
 .yt-container iframe {
   position: absolute;
   top: 0;
@@ -3463,7 +3468,7 @@ a.yo-link:hover {
   .content-list.video > li {
     grid-auto-flow: row;
     grid-template-columns: 1fr;
-    gap: 8px;
+    gap: 16px;
   }
 }
 .content-list.video > li.row-1 {

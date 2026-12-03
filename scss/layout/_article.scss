@@ -387,6 +387,11 @@ a.yo-link {
   aspect-ratio: 16/9;
   max-width: 800px;
   margin: auto;
+  &.short {
+    height: auto;
+    aspect-ratio: 9 / 16;
+    max-width: 100%;
+  }
   iframe {
     position: absolute;
     top: 0;
@@ -644,7 +649,7 @@ a.yo-link {
       @include for-phone {
         grid-auto-flow: row;
         grid-template-columns: 1fr;
-        gap: 8px;
+        gap: 16px;
       }
       &.row-1 {
         grid-template-columns: 1fr;
