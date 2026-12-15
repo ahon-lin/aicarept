@@ -103,6 +103,16 @@
         }
       }
     }
+    &.klu {
+      input[type="radio"] {
+        @include s-tabs(1.125rem, "#form-tab-klu", ".panel-klu", "#panel-klu");
+      }
+      @include for-phone {
+        input[type="radio"] + label {
+          width: 28%;
+        }
+      }
+    }
     &.ila {
       input[type="radio"] {
         @include s-tabs(1.125rem, "#form-tab-ila", ".panel-ila", "#panel-ila");
@@ -156,6 +166,16 @@
     &.cha {
       input[type="radio"] {
         @include s-tabs(1.125rem, "#form-tab-cha", ".panel-cha", "#panel-cha");
+      }
+      @include for-phone {
+        input[type="radio"] + label {
+          width: 28%;
+        }
+      }
+    }
+    &.cyi {
+      input[type="radio"] {
+        @include s-tabs(1.125rem, "#form-tab-cyi", ".panel-cyi", "#panel-cyi");
       }
       @include for-phone {
         input[type="radio"] + label {

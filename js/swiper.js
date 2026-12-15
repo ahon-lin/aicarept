@@ -296,12 +296,14 @@ function initializeSwipers(clinicClass, memberClass) {
 const locations = [
   "tpe",
   "ntpc",
+  "klu",
   "ila",
   "tyn",
   "hsh",
   "mia",
   "txg",
   "cha",
+  "cyi",
   "tnn",
   "khh",
 ];

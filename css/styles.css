@@ -5929,6 +5929,347 @@ section.facility {
     width: 28%;
   }
 }
+.team-member .team-panel.klu input[type=radio] {
+  display: none;
+}
+.team-member .team-panel.klu input[type=radio]:checked + label {
+  border-color: var(--orange);
+  color: var(--black);
+}
+.team-member .team-panel.klu input[type=radio] + label {
+  display: -moz-flex;
+  display: -ms-flex;
+  display: -o-flex;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  width: 200px;
+  color: var(--fontColor);
+  cursor: pointer;
+  font-size: 1.125rem;
+  transition: all 0.2s ease;
+  padding: 16px 4px;
+  border-radius: 100px;
+  border: 2px solid var(--lightGrayf3);
+  text-align: center;
+}
+@media (max-width: 480px) {
+  .team-member .team-panel.klu input[type=radio] + label {
+    font-size: 1rem;
+  }
+}
+.team-member .team-panel.klu input[type=radio] + label:hover {
+  border-color: var(--orange);
+  color: var(--black);
+  opacity: 0.85;
+  cursor: pointer;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu1:checked ~ .panel-klu #panel-klu-1 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu2:checked ~ .panel-klu #panel-klu-2 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu3:checked ~ .panel-klu #panel-klu-3 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu4:checked ~ .panel-klu #panel-klu-4 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu5:checked ~ .panel-klu #panel-klu-5 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu6:checked ~ .panel-klu #panel-klu-6 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu7:checked ~ .panel-klu #panel-klu-7 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu8:checked ~ .panel-klu #panel-klu-8 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu9:checked ~ .panel-klu #panel-klu-9 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu10:checked ~ .panel-klu #panel-klu-10 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu11:checked ~ .panel-klu #panel-klu-11 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu12:checked ~ .panel-klu #panel-klu-12 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu13:checked ~ .panel-klu #panel-klu-13 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu14:checked ~ .panel-klu #panel-klu-14 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu15:checked ~ .panel-klu #panel-klu-15 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu16:checked ~ .panel-klu #panel-klu-16 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu17:checked ~ .panel-klu #panel-klu-17 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu18:checked ~ .panel-klu #panel-klu-18 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu19:checked ~ .panel-klu #panel-klu-19 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu20:checked ~ .panel-klu #panel-klu-20 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu21:checked ~ .panel-klu #panel-klu-21 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu22:checked ~ .panel-klu #panel-klu-22 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu23:checked ~ .panel-klu #panel-klu-23 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu24:checked ~ .panel-klu #panel-klu-24 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu25:checked ~ .panel-klu #panel-klu-25 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu26:checked ~ .panel-klu #panel-klu-26 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu27:checked ~ .panel-klu #panel-klu-27 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu28:checked ~ .panel-klu #panel-klu-28 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu29:checked ~ .panel-klu #panel-klu-29 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu30:checked ~ .panel-klu #panel-klu-30 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu31:checked ~ .panel-klu #panel-klu-31 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu32:checked ~ .panel-klu #panel-klu-32 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu33:checked ~ .panel-klu #panel-klu-33 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu34:checked ~ .panel-klu #panel-klu-34 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu35:checked ~ .panel-klu #panel-klu-35 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu36:checked ~ .panel-klu #panel-klu-36 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu37:checked ~ .panel-klu #panel-klu-37 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu38:checked ~ .panel-klu #panel-klu-38 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu39:checked ~ .panel-klu #panel-klu-39 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu40:checked ~ .panel-klu #panel-klu-40 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu41:checked ~ .panel-klu #panel-klu-41 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu42:checked ~ .panel-klu #panel-klu-42 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu43:checked ~ .panel-klu #panel-klu-43 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu44:checked ~ .panel-klu #panel-klu-44 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu45:checked ~ .panel-klu #panel-klu-45 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu46:checked ~ .panel-klu #panel-klu-46 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu47:checked ~ .panel-klu #panel-klu-47 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu48:checked ~ .panel-klu #panel-klu-48 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu49:checked ~ .panel-klu #panel-klu-49 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.klu input[type=radio]#form-tab-klu50:checked ~ .panel-klu #panel-klu-50 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+@media (max-width: 480px) {
+  .team-member .team-panel.klu input[type=radio] + label {
+    width: 28%;
+  }
+}
 .team-member .team-panel.ila input[type=radio] {
   display: none;
 }
@@ -7972,6 +8313,347 @@ section.facility {
 }
 @media (max-width: 480px) {
   .team-member .team-panel.cha input[type=radio] + label {
+    width: 28%;
+  }
+}
+.team-member .team-panel.cyi input[type=radio] {
+  display: none;
+}
+.team-member .team-panel.cyi input[type=radio]:checked + label {
+  border-color: var(--orange);
+  color: var(--black);
+}
+.team-member .team-panel.cyi input[type=radio] + label {
+  display: -moz-flex;
+  display: -ms-flex;
+  display: -o-flex;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  width: 200px;
+  color: var(--fontColor);
+  cursor: pointer;
+  font-size: 1.125rem;
+  transition: all 0.2s ease;
+  padding: 16px 4px;
+  border-radius: 100px;
+  border: 2px solid var(--lightGrayf3);
+  text-align: center;
+}
+@media (max-width: 480px) {
+  .team-member .team-panel.cyi input[type=radio] + label {
+    font-size: 1rem;
+  }
+}
+.team-member .team-panel.cyi input[type=radio] + label:hover {
+  border-color: var(--orange);
+  color: var(--black);
+  opacity: 0.85;
+  cursor: pointer;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi1:checked ~ .panel-cyi #panel-cyi-1 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi2:checked ~ .panel-cyi #panel-cyi-2 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi3:checked ~ .panel-cyi #panel-cyi-3 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi4:checked ~ .panel-cyi #panel-cyi-4 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi5:checked ~ .panel-cyi #panel-cyi-5 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi6:checked ~ .panel-cyi #panel-cyi-6 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi7:checked ~ .panel-cyi #panel-cyi-7 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi8:checked ~ .panel-cyi #panel-cyi-8 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi9:checked ~ .panel-cyi #panel-cyi-9 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi10:checked ~ .panel-cyi #panel-cyi-10 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi11:checked ~ .panel-cyi #panel-cyi-11 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi12:checked ~ .panel-cyi #panel-cyi-12 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi13:checked ~ .panel-cyi #panel-cyi-13 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi14:checked ~ .panel-cyi #panel-cyi-14 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi15:checked ~ .panel-cyi #panel-cyi-15 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi16:checked ~ .panel-cyi #panel-cyi-16 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi17:checked ~ .panel-cyi #panel-cyi-17 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi18:checked ~ .panel-cyi #panel-cyi-18 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi19:checked ~ .panel-cyi #panel-cyi-19 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi20:checked ~ .panel-cyi #panel-cyi-20 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi21:checked ~ .panel-cyi #panel-cyi-21 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi22:checked ~ .panel-cyi #panel-cyi-22 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi23:checked ~ .panel-cyi #panel-cyi-23 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi24:checked ~ .panel-cyi #panel-cyi-24 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi25:checked ~ .panel-cyi #panel-cyi-25 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi26:checked ~ .panel-cyi #panel-cyi-26 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi27:checked ~ .panel-cyi #panel-cyi-27 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi28:checked ~ .panel-cyi #panel-cyi-28 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi29:checked ~ .panel-cyi #panel-cyi-29 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi30:checked ~ .panel-cyi #panel-cyi-30 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi31:checked ~ .panel-cyi #panel-cyi-31 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi32:checked ~ .panel-cyi #panel-cyi-32 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi33:checked ~ .panel-cyi #panel-cyi-33 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi34:checked ~ .panel-cyi #panel-cyi-34 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi35:checked ~ .panel-cyi #panel-cyi-35 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi36:checked ~ .panel-cyi #panel-cyi-36 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi37:checked ~ .panel-cyi #panel-cyi-37 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi38:checked ~ .panel-cyi #panel-cyi-38 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi39:checked ~ .panel-cyi #panel-cyi-39 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi40:checked ~ .panel-cyi #panel-cyi-40 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi41:checked ~ .panel-cyi #panel-cyi-41 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi42:checked ~ .panel-cyi #panel-cyi-42 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi43:checked ~ .panel-cyi #panel-cyi-43 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi44:checked ~ .panel-cyi #panel-cyi-44 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi45:checked ~ .panel-cyi #panel-cyi-45 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi46:checked ~ .panel-cyi #panel-cyi-46 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi47:checked ~ .panel-cyi #panel-cyi-47 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi48:checked ~ .panel-cyi #panel-cyi-48 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi49:checked ~ .panel-cyi #panel-cyi-49 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+.team-member .team-panel.cyi input[type=radio]#form-tab-cyi50:checked ~ .panel-cyi #panel-cyi-50 {
+  display: block;
+  z-index: 1;
+  opacity: 1;
+  visibility: visible;
+}
+@media (max-width: 480px) {
+  .team-member .team-panel.cyi input[type=radio] + label {
     width: 28%;
   }
 }
