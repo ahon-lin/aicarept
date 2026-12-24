@@ -208,6 +208,9 @@
           height: auto;
         }
         .notice {
+          h3 {
+            align-self: flex-start;
+          }
           ul {
             // background-color: var(--lightGrayf9);
             li {

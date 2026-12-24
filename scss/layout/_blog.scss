@@ -55,9 +55,6 @@
       &:hover {
         border-color: var(--orange);
         filter: saturate(120%);
-        h2 {
-          font-size: 1.375rem;
-        }
       }
 
       @include for-phone {

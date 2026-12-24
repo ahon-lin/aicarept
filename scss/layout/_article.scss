@@ -16,7 +16,7 @@
   max-width: 1000px;
   margin: auto;
   &.mt {
-    margin-top: 64px;
+    margin-top: 72px;
   }
 
   @include for-phone {
@@ -170,6 +170,12 @@
       font-weight: 400;
       font-size: 1rem;
       color: var(--tag);
+      &.ref {
+        font-size: 0.875rem;
+        border-top: solid 0.5px var(--border);
+        margin-top: 1rem;
+        width: 100%;
+      }
     }
     & > mark {
       background-color: var(--lightGreen);
@@ -291,6 +297,100 @@
       p {
         font-size: 1.125rem;
         font-weight: 400;
+      }
+    }
+  }
+
+  // 審閱物理治療師簡介
+  .reviewer-card {
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    background-color: var(--surface-container);
+    padding: 32px;
+    margin: 40px 0;
+    box-shadow: 2px 2px 5px -2px var(--boxShadow);
+    @include for-phone {
+      padding: 16px;
+    }
+    h3,
+    h4,
+    p {
+      margin: 0;
+      padding: 0;
+    }
+    p,
+    li {
+      font-size: 1rem;
+      line-height: 1.6;
+      letter-spacing: 0.5px;
+    }
+    .profile {
+      @include flexbox-gap(row, start, start, 24px);
+      @include for-phone {
+        gap: 16px;
+        flex-direction: column;
+      }
+      img {
+        flex-shrink: 0;
+        width: 128px;
+        height: auto;
+        aspect-ratio: 4/5;
+        object-fit: cover;
+        border-radius: 12px;
+        @include for-phone {
+          width: 88px;
+        }
+      }
+      .label {
+        color: var(--green);
+        font-size: 0.875rem;
+        font-weight: 500;
+      }
+      h3 {
+        font-size: 1.5rem;
+        line-height: 1.5;
+        @include for-phone {
+          font-size: 1.25rem;
+        }
+      }
+      .position {
+        color: var(--tag);
+        margin-bottom: 8px;
+      }
+    }
+    .detail {
+      @include grid(row, repeat(3, 1fr), auto, unset, 24px);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      margin: 24px 0 16px 0;
+      padding: 24px 0;
+      @include for-pad {
+        grid-template-columns: 1fr;
+      }
+      h4 {
+        color: var(--green);
+        font-size: 1rem;
+        margin-bottom: 8px;
+      }
+      li {
+        list-style: disc;
+        margin-left: 1.25rem;
+        font-weight: 300;
+      }
+    }
+    .review-info {
+      @include flexbox-gap(row, center, space-between, 8px);
+      flex-wrap: wrap;
+      p {
+        font-size: 0.875rem;
+        color: var(--tag);
+      }
+      a {
+        color: var(--orange);
+        @include ease(0.2s);
+        &:hover {
+          color: var(--orange-focus);
+        }
       }
     }
   }
@@ -477,6 +577,7 @@ a.yo-link {
   @include grid(row, repeat(1, 1fr), auto, unset, 0px);
   // border: 1px solid var(--border);
   margin-bottom: 40px;
+  width: 100%;
 
   li {
     margin: 0;
@@ -530,7 +631,7 @@ a.yo-link {
   }
   &.qa {
     li {
-      font-size: 1.125rem;
+      font-size: 1rem;
       letter-spacing: 0.5px;
       font-weight: 500;
       @include flexbox(row, center, start);
@@ -551,8 +652,10 @@ a.yo-link {
     }
     .qa-list {
       margin-bottom: unset;
+      width: calc(100% - 40px);
       p {
         margin-left: unset;
+        padding: unset;
       }
     }
   }
@@ -614,7 +717,7 @@ a.yo-link {
 
       h4 {
         border-right: 3px solid var(--orange);
-        font-size: 1.25rem;
+        font-size: 1rem;
         padding-right: 16px;
         line-height: 1.25;
         letter-spacing: 0.5px;
@@ -641,6 +744,7 @@ a.yo-link {
     border: 2px solid var(--green);
     box-shadow: 4px 4px 0px var(--green);
     margin-bottom: 24px;
+    position: relative;
 
     & > li {
       @include grid(column, 400px 1fr, auto, unset, 24px);
@@ -689,6 +793,11 @@ a.yo-link {
         background-color: var(--white);
       }
     }
+    .yt-container {
+      position: sticky;
+      top: 80px;
+      @include ease(0.2s);
+    }
     .vinfo-container {
       ol {
         li {
@@ -723,6 +832,64 @@ a.yo-link {
       }
       h4 {
         padding-right: unset;
+        border: unset;
+      }
+    }
+  }
+}
+
+/* 治療種類區塊 */
+.therapy-type {
+  ul {
+    @include grid(column, 1fr 1fr 1fr, auto, unset, 0);
+    border: 1px solid var(--border);
+    @include for-pad {
+      @include grid(row, auto, 1fr 1fr 1fr, unset, 0);
+    }
+    li {
+      width: 100%;
+      border: unset;
+      gap: 8px;
+      @include flexbox(column, start, start);
+      border-right: 1px solid var(--border);
+      padding: 32px;
+      @include for-pad {
+        padding: 32px;
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+      }
+      @include for-phone {
+        padding: 24px;
+      }
+      &:last-child {
+        border-right: none;
+        text-align: left;
+      }
+
+      h3 {
+        border-bottom: 3px solid var(--orange);
+        width: fit-content;
+        padding-bottom: 4px;
+        margin: 0 0 0.75rem 0;
+        @include for-pad {
+          margin-bottom: 0.5rem;
+        }
+        &:first-of-type {
+          border-bottom: 3px solid var(--lightGreen);
+        }
+      }
+      .description {
+        height: 100%;
+      }
+    }
+    .l-desc {
+      display: block;
+      border: unset;
+      padding-left: 1.5rem;
+      li {
+        display: list-item;
+        list-style: number;
+        padding: unset;
         border: unset;
       }
     }

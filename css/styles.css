@@ -2678,9 +2678,6 @@ hr {
   border-color: var(--orange);
   filter: saturate(120%);
 }
-.blog .blogGrid .article:hover h2 {
-  font-size: 1.375rem;
-}
 @media (max-width: 480px) {
   .blog .blogGrid .article {
     gap: 0;
@@ -2751,7 +2748,7 @@ hr {
   margin: auto;
 }
 .articleContainer.mt {
-  margin-top: 64px;
+  margin-top: 72px;
 }
 @media (max-width: 480px) {
   .articleContainer {
@@ -2926,6 +2923,12 @@ hr {
   font-size: 1rem;
   color: var(--tag);
 }
+.articleContainer p.note.ref {
+  font-size: 0.875rem;
+  border-top: solid 0.5px var(--border);
+  margin-top: 1rem;
+  width: 100%;
+}
 .articleContainer p > mark {
   background-color: var(--lightGreen);
 }
@@ -3071,6 +3074,128 @@ hr {
 .articleContainer .info-container.reserve p {
   font-size: 1.125rem;
   font-weight: 400;
+}
+.articleContainer .reviewer-card {
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background-color: var(--surface-container);
+  padding: 32px;
+  margin: 40px 0;
+  box-shadow: 2px 2px 5px -2px var(--boxShadow);
+}
+@media (max-width: 480px) {
+  .articleContainer .reviewer-card {
+    padding: 16px;
+  }
+}
+.articleContainer .reviewer-card h3,
+.articleContainer .reviewer-card h4,
+.articleContainer .reviewer-card p {
+  margin: 0;
+  padding: 0;
+}
+.articleContainer .reviewer-card p,
+.articleContainer .reviewer-card li {
+  font-size: 1rem;
+  line-height: 1.6;
+  letter-spacing: 0.5px;
+}
+.articleContainer .reviewer-card .profile {
+  display: -moz-flex;
+  display: -ms-flex;
+  display: -o-flex;
+  display: flex;
+  flex-direction: row;
+  align-items: start;
+  justify-content: start;
+  gap: 24px;
+}
+@media (max-width: 480px) {
+  .articleContainer .reviewer-card .profile {
+    gap: 16px;
+    flex-direction: column;
+  }
+}
+.articleContainer .reviewer-card .profile img {
+  flex-shrink: 0;
+  width: 128px;
+  height: auto;
+  aspect-ratio: 4/5;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 12px;
+}
+@media (max-width: 480px) {
+  .articleContainer .reviewer-card .profile img {
+    width: 88px;
+  }
+}
+.articleContainer .reviewer-card .profile .label {
+  color: var(--green);
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+.articleContainer .reviewer-card .profile h3 {
+  font-size: 1.5rem;
+  line-height: 1.5;
+}
+@media (max-width: 480px) {
+  .articleContainer .reviewer-card .profile h3 {
+    font-size: 1.25rem;
+  }
+}
+.articleContainer .reviewer-card .profile .position {
+  color: var(--tag);
+  margin-bottom: 8px;
+}
+.articleContainer .reviewer-card .detail {
+  display: grid;
+  grid-auto-flow: row;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: auto;
+  place-items: unset;
+  gap: 24px;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  margin: 24px 0 16px 0;
+  padding: 24px 0;
+}
+@media (max-width: 768px) {
+  .articleContainer .reviewer-card .detail {
+    grid-template-columns: 1fr;
+  }
+}
+.articleContainer .reviewer-card .detail h4 {
+  color: var(--green);
+  font-size: 1rem;
+  margin-bottom: 8px;
+}
+.articleContainer .reviewer-card .detail li {
+  list-style: disc;
+  margin-left: 1.25rem;
+  font-weight: 300;
+}
+.articleContainer .reviewer-card .review-info {
+  display: -moz-flex;
+  display: -ms-flex;
+  display: -o-flex;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.articleContainer .reviewer-card .review-info p {
+  font-size: 0.875rem;
+  color: var(--tag);
+}
+.articleContainer .reviewer-card .review-info a {
+  color: var(--orange);
+  transition: all 0.2s ease;
+}
+.articleContainer .reviewer-card .review-info a:hover {
+  color: var(--orange-focus);
 }
 
 .share {
@@ -3281,6 +3406,7 @@ a.yo-link:hover {
   place-items: unset;
   gap: 0px;
   margin-bottom: 40px;
+  width: 100%;
 }
 .content-list li {
   margin: 0;
@@ -3329,7 +3455,7 @@ a.yo-link:hover {
   margin: 0 0 0.5rem 0;
 }
 .content-list.qa li {
-  font-size: 1.125rem;
+  font-size: 1rem;
   letter-spacing: 0.5px;
   font-weight: 500;
   display: -moz-flex;
@@ -3359,9 +3485,11 @@ a.yo-link:hover {
 }
 .content-list.qa .qa-list {
   margin-bottom: unset;
+  width: calc(100% - 40px);
 }
 .content-list.qa .qa-list p {
   margin-left: unset;
+  padding: unset;
 }
 .content-list.item {
   grid-template-columns: repeat(4, 200px);
@@ -3428,7 +3556,7 @@ a.yo-link:hover {
 }
 .content-list.reason li h4 {
   border-right: 3px solid var(--orange);
-  font-size: 1.25rem;
+  font-size: 1rem;
   padding-right: 16px;
   line-height: 1.25;
   letter-spacing: 0.5px;
@@ -3453,6 +3581,7 @@ a.yo-link:hover {
   border: 2px solid var(--green);
   box-shadow: 4px 4px 0px var(--green);
   margin-bottom: 24px;
+  position: relative;
 }
 .content-list.video > li {
   display: grid;
@@ -3509,6 +3638,11 @@ a.yo-link:hover {
   grid-template-columns: 1fr;
   background-color: var(--white);
 }
+.content-list.video .yt-container {
+  position: sticky;
+  top: 80px;
+  transition: all 0.2s ease;
+}
 .content-list.video .vinfo-container ol li {
   margin-left: 1.5rem;
   padding: 0.5rem 0;
@@ -3540,6 +3674,86 @@ a.yo-link:hover {
 }
 .content-list.sub-list li h4 {
   padding-right: unset;
+  border: unset;
+}
+
+/* 治療種類區塊 */
+.therapy-type ul {
+  display: grid;
+  grid-auto-flow: column;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: auto;
+  place-items: unset;
+  gap: 0;
+  border: 1px solid var(--border);
+}
+@media (max-width: 768px) {
+  .therapy-type ul {
+    display: grid;
+    grid-auto-flow: row;
+    grid-template-columns: auto;
+    grid-template-rows: 1fr 1fr 1fr;
+    place-items: unset;
+    gap: 0;
+  }
+}
+.therapy-type ul li {
+  width: 100%;
+  border: unset;
+  gap: 8px;
+  display: -moz-flex;
+  display: -ms-flex;
+  display: -o-flex;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: start;
+  border-right: 1px solid var(--border);
+  padding: 32px;
+}
+@media (max-width: 768px) {
+  .therapy-type ul li {
+    padding: 32px;
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+}
+@media (max-width: 480px) {
+  .therapy-type ul li {
+    padding: 24px;
+  }
+}
+.therapy-type ul li:last-child {
+  border-right: none;
+  text-align: left;
+}
+.therapy-type ul li h3 {
+  border-bottom: 3px solid var(--orange);
+  width: -moz-fit-content;
+  width: fit-content;
+  padding-bottom: 4px;
+  margin: 0 0 0.75rem 0;
+}
+@media (max-width: 768px) {
+  .therapy-type ul li h3 {
+    margin-bottom: 0.5rem;
+  }
+}
+.therapy-type ul li h3:first-of-type {
+  border-bottom: 3px solid var(--lightGreen);
+}
+.therapy-type ul li .description {
+  height: 100%;
+}
+.therapy-type ul .l-desc {
+  display: block;
+  border: unset;
+  padding-left: 1.5rem;
+}
+.therapy-type ul .l-desc li {
+  display: list-item;
+  list-style: number;
+  padding: unset;
   border: unset;
 }
 
@@ -4856,6 +5070,9 @@ section.facility {
 }
 .prolotherapy article .treatment .process-container img {
   height: auto;
+}
+.prolotherapy article .treatment .process-container .notice h3 {
+  align-self: flex-start;
 }
 .prolotherapy article .treatment .process-container .notice ul li {
   padding: 8px 16px;
